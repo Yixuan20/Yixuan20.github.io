@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yixuan Li's website"
-description              : "HCI🤖 Designer🧑‍🎨  <br>Email: yixuan-li25@mails.tsinghua.edu.cn"
+description              : "Email: yixuan-li25@mails.tsinghua.edu.cn"
 repository               : "yixuan20/yixuan20.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yixuan Li"
   avatar           : "images/image 1490.jpg"
-  bio              : "I am a second-year M.S. student at Tsinghua University. My research explores HCI with physical AI systems, focusing on multimodal interaction and human–robot collaboration to augment human capabilities in learning, creativity, and everyday activities."
+  bio              : "My research explores HCI with physical AI systems, focusing on multimodal interaction and human–robot collaboration to augment human capabilities in learning, creativity, and everyday activities."
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 
