@@ -192,7 +192,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 ## ◻️ Research 
 
-- [PEACH Lab, ETH Zurich](https://peachlab.inf.ethz.ch/) — Human–robot interaction and physical interfaces for interacting with robots.
+- *2026.09 - Present* — [PEACH Lab, ETH Zurich](https://peachlab.inf.ethz.ch/) — Human–robot interaction and physical interfaces for interacting with robots.
 - *2026.10 - Present* — BMW Group, **Research Intern** — Gaze interaction for AR-HUDs; data analysis.
 - *2025.12 - 2026.09* — [DE4M Lab, The University of Texas at Dallas](https://www.de4m.xyz/), **Visiting Scholar** — Swarm robots for on-demand haptic feedback in virtual reality.
 - *2024.07 - 2025.09* — [ARK Lab, HKUST (GZ)](https://arkxlab.github.io/), **Full-time Research Assistant** — Embodied AI and multimodal human–robot interaction, with a focus on soft robotic interfaces.
