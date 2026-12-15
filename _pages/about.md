@@ -329,7 +329,8 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 # 🎖 Scholarships
 
-- *2026* Tsinghua University Outstanding Student Award
+- *2026* DAAD STIBET Scholarship, German Federal Foreign Office
+- *2026* Tsinghua University First-Class Scholarship and Outstanding Student, sole recipient in my major — BYD Scholarship
 - *2025* [Baosteel Outstanding Student Scholarship](http://www.bsef.baosteel.com/#/) (awarded annually to ~500 students in China)
 - *2025, 2024* China National Scholarship (Top 1%)
 - *2025, 2024, 2023* BJFU Outstanding Student First Class Scholarship (Top 2%)
