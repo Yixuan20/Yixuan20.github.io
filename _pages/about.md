@@ -324,6 +324,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 # 📖 Education
 
+- *2026.09 - 2027.04*, <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Logo_of_the_Technical_University_of_Munich.svg" alt="Technical University of Munich" style="zoom:10%;" /> Exchange Student in Informatics at the Technical University of Munich.
 - *2025.09 - Now*, <img src="https://s2.loli.net/2024/11/22/nyLrt4gP86W2u9S.png" alt="Tsinghua University" style="zoom:10%;" /> M.S. in Electronic Information at Tsinghua University (**GPA 4.0/4.0, Ranked 1/1428**).
 - *2021.09 - 2025.06*, <img src="https://s2.loli.net/2024/11/22/qA7LrlcBRwZQj8z.png" alt="Beijing Forestry University" style="zoom:10%;" /> B.A. in Product Design, Beijing Forestry University (**GPA 3.88/4.0, Ranked 1/33**).
 - *2021.09 - 2022.09*, <img src="https://s2.loli.net/2024/11/22/qA7LrlcBRwZQj8z.png" alt="Beijing Forestry University" style="zoom:10%;" /> Minor in Computer Art, School of Information Science and Technology, Beijing Forestry University.
