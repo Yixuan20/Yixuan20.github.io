@@ -152,7 +152,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/project-gifs/fabforge.gif" alt="FabForge AI-assisted fabrication research ideation system" loading="lazy">
+        <img class="publication-thumb" src="/images/project-gifs/fabforge.gif?v=2" alt="FabForge AI-assisted fabrication research ideation system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
             <div class="publication-title">FabForge: AI-Assisted Fabrication Research Ideation through Cross-Discipline Exploration</div>
