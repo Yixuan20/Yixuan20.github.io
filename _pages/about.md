@@ -48,7 +48,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://s2.loli.net/2024/11/22/SwoF3c1CXb6TPp7.jpg" alt="SemanticTap haptic toolkit">
+        <div class="publication-thumb publication-thumb--semantictap">
+            <img src="https://s2.loli.net/2024/11/22/SwoF3c1CXb6TPp7.jpg" alt="SemanticTap web interface and example of redesigned smartphone vibration">
+        </div>
         <div class="publication-list-content">
             <div class="publication-venue">ACM ICMI '24</div>
             <a class="publication-title" href="https://dl.acm.org/doi/abs/10.1145/3678957.3685739">SemanticTap: A Haptic Toolkit for Vibration Semantic Design of Smartphone</a>
