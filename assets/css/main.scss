@@ -196,6 +196,14 @@
         align-items: start;
     }
 
+    .publication-list-item--animated {
+        grid-template-columns: minmax(0, 1fr);
+
+        picture {
+            max-width: 480px;
+        }
+    }
+
     .publication-thumb {
         display: block;
         width: 100%;
@@ -258,6 +266,10 @@
         .publication-list-item--featured {
             grid-template-columns: 224px minmax(0, 1fr);
             gap: 1rem;
+        }
+
+        .publication-list-item--animated {
+            grid-template-columns: 300px minmax(0, 1fr);
         }
     }
 }
