@@ -108,7 +108,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/motion.png" alt="Move2Motion embodied 3D motion design system">
+        <img class="publication-thumb" src="/images/project-gifs/move2motion.gif" alt="Move2Motion embodied 3D motion design system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
             <div class="publication-title">Move2Motion: 3D Motion Design Using Embodied Motion Gesturing and Prompt-Based Movement Description</div>
