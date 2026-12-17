@@ -38,7 +38,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 <div class="publication-list publication-list--no-last-divider">
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://i.ibb.co/4gRSy9cd/lyx1.png" alt="GenRole personalized role-play system">
+        <img class="publication-thumb" src="/images/project-gifs/genrole.gif" alt="GenRole personalized role-play system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM CHI '26</div>
             <div class="publication-title">GenRole: Personalizing Role Play for Educators Supporting Autistic Students’ Social Interaction Learning</div>
