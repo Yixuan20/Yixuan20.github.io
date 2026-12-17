@@ -78,10 +78,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/vhook.gif">
-            <img class="publication-thumb" src="/images/v-hook.png" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
-        </picture>
+        <img class="publication-thumb" src="/images/project-gifs/vhook.gif" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
             <a class="publication-title" href="https://programs.sigchi.org/uist/2026/program/session/278204">V-Hook: Morphology-Mediated Vibration-Driven Locomotion through 3D-Printed Hook Structures</a>
@@ -100,10 +97,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/hanoch.gif">
-            <img class="publication-thumb" src="/images/hanoch.png" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
-        </picture>
+        <img class="publication-thumb" src="/images/project-gifs/hanoch.gif" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
             <div class="publication-title">HanoCH: Supporting BLV Users in Active Exploration of Cultural Heritage through Modular Multimodal Interaction</div>
@@ -121,10 +115,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/tactio.gif">
-            <img class="publication-thumb" src="/images/tactio.png" alt="Tactio distributed haptic interface for virtual reality" loading="lazy">
-        </picture>
+        <img class="publication-thumb" src="/images/project-gifs/tactio.gif" alt="Tactio distributed haptic interface for virtual reality" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
             <div class="publication-title">Tactio: A Distributed Haptic Interface for On-Demand Contact Feedback in Virtual Reality</div>
@@ -137,10 +128,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 <div class="publication-list">
     <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/redfox.gif">
-            <img class="publication-thumb" src="/images/redfox.png" alt="CAREFox embodied learning companion system" loading="lazy">
-        </picture>
+        <img class="publication-thumb" src="/images/project-gifs/redfox.gif" alt="CAREFox embodied learning companion system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM MM '26 Demo</div>
             <div class="publication-title">CAREFox: An LLM-Assisted Embodied Multimodal Companion for Care-Based EFL Learning with Children</div>
@@ -158,10 +146,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/sofibudy.gif">
-            <img class="publication-thumb" src="https://i.ibb.co/hR8FVxC5/Frame-2090053424.png" alt="SofiBuddy soft on-body interface" loading="lazy">
-        </picture>
+        <img class="publication-thumb" src="/images/project-gifs/sofibudy.gif" alt="SofiBuddy soft on-body interface" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM SIGGRAPH Asia '25 Poster</div>
             <a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757374.3771432">SofiBuddy: Soft mobile Interface for On-Body Interaction</a>
@@ -247,10 +232,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 <div class='paper-box-image'>
     <div>
         <div class="badge">Commercial Products</div>
-        <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/redfox.gif">
-            <img src="https://i.ibb.co/6JpmRLQZ/Group-2090054969.png" alt="RedFOX language-learning companion" loading="lazy">
-        </picture>
+        <img src="/images/project-gifs/redfox.gif" alt="RedFOX language-learning companion" loading="lazy">
     </div>
 </div>
 <div class='paper-box-text'>
@@ -301,10 +283,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     <div class='paper-box-image'>
         <div>
             <div class="badge">Art Exhibition</div>
-            <picture>
-                <source media="(prefers-reduced-motion: no-preference)" srcset="/images/project-gifs/eispace.gif">
-                <img src="https://i.ibb.co/YBYvhLG9/119.jpg" alt="IKEA × LIVAT Healing Space installation" loading="lazy">
-            </picture>
+            <img src="/images/project-gifs/eispace.gif" alt="IKEA × LIVAT Healing Space installation" loading="lazy">
         </div>
     </div>
     <div class='paper-box-text'>

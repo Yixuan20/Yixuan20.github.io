@@ -199,7 +199,7 @@
     .publication-list-item--animated {
         grid-template-columns: minmax(0, 1fr);
 
-        picture {
+        .publication-thumb {
             max-width: 480px;
         }
     }
