@@ -34,19 +34,51 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 # 📝 Publications 
 
-## Embodied & Robotic Interfaces
+## Human–AI Collaboration
 
 <div class="publication-list publication-list--no-last-divider">
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/project-gifs/vhook.gif" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
+        <img class="publication-thumb" src="/images/project-gifs/genrole.gif" alt="GenRole personalized role-play system" loading="lazy">
         <div class="publication-list-content">
-            <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
-            <a class="publication-title" href="https://programs.sigchi.org/uist/2026/program/session/278204">V-Hook: Morphology-Mediated Vibration-Driven Locomotion through 3D-Printed Hook Structures</a>
-            <p>Shuai Wang, Xichun Wang, Junzhe Ji, Xiaoyang Zhu, Shuyang Ji, Yue Tao, Yue Chen, <b>Yixuan Li</b>, Zonglin Lai, Ye Tao, Guanyun Wang</p>
-            <div class="publication-keywords">Co-author · Vibration-Driven Locomotion · Computational Fabrication</div>
+            <div class="publication-venue">ACM CHI '26</div>
+            <div class="publication-title">GenRole: Personalizing Role Play for Educators Supporting Autistic Students’ Social Interaction Learning</div>
+            <p><b>Yixuan Li</b>, Keyi Zeng, Jiaqi Zong, Yingying Zhang, Hongzhu Deng, Li Wang, Xin Tong∗</p>
+            <div class="publication-keywords">Interactive Systems · AI-Assisted Creative Tools</div>
         </div>
     </div>
 
+    <div class="publication-list-item publication-list-item--featured">
+        <img class="publication-thumb" src="/images/project-gifs/fabforge.gif?v=2" alt="FabForge AI-assisted fabrication research ideation system" loading="lazy">
+        <div class="publication-list-content">
+            <div class="publication-venue">In submission</div>
+            <div class="publication-title">FabForge: AI-Assisted Fabrication Research Ideation through Cross-Discipline Exploration</div>
+            <p><b>Yixuan Li</b>, Zimai Qin, Liang He</p>
+        </div>
+    </div>
+
+    <div class="publication-list-item publication-list-item--featured">
+        <img class="publication-thumb" src="https://i.ibb.co/R4syvHQM/Screenshot-2026-06-06-at-13-13-22.png" alt="Glitter LLM virtual agent">
+        <div class="publication-list-content">
+            <div class="publication-venue">IJHCI '26</div>
+            <div class="publication-title">Glitter: Exploring an LLM Virtual Agent for Supporting Practitioners in Behavioral Interventions of Autistic Children</div>
+            <p>Xin Tong, Liwen He, Zhaowen Deng, Weibo Li, Ziheng Tang, <b>Yixuan Li</b>, Yutong Ren, Matthew Louis Mauriello, Ming Li</p>
+            <div class="publication-keywords">LLM Virtual Agent · Behavioral Interventions</div>
+        </div>
+    </div>
+
+    <div class="publication-list-item publication-list-item--featured">
+        <img class="publication-thumb publication-thumb--contain" src="/images/realm.png" alt="Testing behavioral adaptation in repeated LLM agent interactions">
+        <div class="publication-list-content">
+            <div class="publication-venue">EMNLP 2026 Workshop REALM</div>
+            <a class="publication-title" href="https://openreview.net/forum?id=PDQxtrrHVs">Testing Behavioral Adaptation in Repeated Interactions Between LLM Agents</a>
+            <p>Lixin Liu, <b>Yixuan Li</b>, Yutian Lu, Shiguang Ni</p>
+        </div>
+    </div>
+</div>
+
+## Embodied & Robotic Interfaces
+
+<div class="publication-list publication-list--no-last-divider">
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/tactio.gif" alt="Tactio distributed haptic interface for virtual reality" loading="lazy">
         <div class="publication-list-content">
@@ -81,6 +113,16 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM MM '26 Demo</div>
             <div class="publication-title">CAREFox: An LLM-Assisted Embodied Multimodal Companion for Care-Based EFL Learning with Children</div>
             <p><b>Yixuan Li</b>, Zixuan Gui, Yutian Lu, Shuai Wang, Mingyue Qu, Shiguang Ni</p>
+        </div>
+    </div>
+
+    <div class="publication-list-item publication-list-item--featured">
+        <img class="publication-thumb" src="/images/project-gifs/vhook.gif" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
+        <div class="publication-list-content">
+            <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
+            <a class="publication-title" href="https://programs.sigchi.org/uist/2026/program/session/278204">V-Hook: Morphology-Mediated Vibration-Driven Locomotion through 3D-Printed Hook Structures</a>
+            <p>Shuai Wang, Xichun Wang, Junzhe Ji, Xiaoyang Zhu, Shuyang Ji, Yue Tao, Yue Chen, <b>Yixuan Li</b>, Zonglin Lai, Ye Tao, Guanyun Wang</p>
+            <div class="publication-keywords">Co-author · Vibration-Driven Locomotion · Computational Fabrication</div>
         </div>
     </div>
 </div>
@@ -134,48 +176,6 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM CHI '26 Poster</div>
             <div class="publication-title">From Waste to Worth: A Participatory Service System for Furniture Upcycling with Recycled Plastics</div>
             <p><b>Yixuan Li</b>, Peixuan Liu, Jie Zhang, Xin Tong</p>
-        </div>
-    </div>
-</div>
-
-## Human–AI Collaboration
-
-<div class="publication-list publication-list--no-last-divider">
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/project-gifs/genrole.gif" alt="GenRole personalized role-play system" loading="lazy">
-        <div class="publication-list-content">
-            <div class="publication-venue">ACM CHI '26</div>
-            <div class="publication-title">GenRole: Personalizing Role Play for Educators Supporting Autistic Students’ Social Interaction Learning</div>
-            <p><b>Yixuan Li</b>, Keyi Zeng, Jiaqi Zong, Yingying Zhang, Hongzhu Deng, Li Wang, Xin Tong∗</p>
-            <div class="publication-keywords">Interactive Systems · AI-Assisted Creative Tools</div>
-        </div>
-    </div>
-
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/project-gifs/fabforge.gif?v=2" alt="FabForge AI-assisted fabrication research ideation system" loading="lazy">
-        <div class="publication-list-content">
-            <div class="publication-venue">In submission</div>
-            <div class="publication-title">FabForge: AI-Assisted Fabrication Research Ideation through Cross-Discipline Exploration</div>
-            <p><b>Yixuan Li</b>, Zimai Qin, Liang He</p>
-        </div>
-    </div>
-
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://i.ibb.co/R4syvHQM/Screenshot-2026-06-06-at-13-13-22.png" alt="Glitter LLM virtual agent">
-        <div class="publication-list-content">
-            <div class="publication-venue">IJHCI '26</div>
-            <div class="publication-title">Glitter: Exploring an LLM Virtual Agent for Supporting Practitioners in Behavioral Interventions of Autistic Children</div>
-            <p>Xin Tong, Liwen He, Zhaowen Deng, Weibo Li, Ziheng Tang, <b>Yixuan Li</b>, Yutong Ren, Matthew Louis Mauriello, Ming Li</p>
-            <div class="publication-keywords">LLM Virtual Agent · Behavioral Interventions</div>
-        </div>
-    </div>
-
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb publication-thumb--contain" src="/images/realm.png" alt="Testing behavioral adaptation in repeated LLM agent interactions">
-        <div class="publication-list-content">
-            <div class="publication-venue">EMNLP 2026 Workshop REALM</div>
-            <a class="publication-title" href="https://openreview.net/forum?id=PDQxtrrHVs">Testing Behavioral Adaptation in Repeated Interactions Between LLM Agents</a>
-            <p>Lixin Liu, <b>Yixuan Li</b>, Yutian Lu, Shiguang Ni</p>
         </div>
     </div>
 </div>
