@@ -217,7 +217,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 <div class='paper-box-image'>
     <div>
         <div class="badge">Commercial Products</div>
-         <img src="https://i.ibb.co/XZdvR3dK/Group-2090054933.png" alt="Group 2090054933" width="100%">
+         <img src="/images/project-gifs/sweekar.gif" alt="Sweekar AI pocket pet" loading="lazy">
     </div>
 </div>
 <div class='paper-box-text'>
