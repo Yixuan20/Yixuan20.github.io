@@ -57,7 +57,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://i.ibb.co/R4syvHQM/Screenshot-2026-06-06-at-13-13-22.png" alt="Glitter LLM virtual agent">
+        <img class="publication-thumb publication-thumb--compact" src="https://i.ibb.co/R4syvHQM/Screenshot-2026-06-06-at-13-13-22.png" alt="Glitter LLM virtual agent">
         <div class="publication-list-content">
             <div class="publication-venue">IJHCI '26</div>
             <div class="publication-title">Glitter: Exploring an LLM Virtual Agent for Supporting Practitioners in Behavioral Interventions of Autistic Children</div>
@@ -67,7 +67,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb publication-thumb--contain" src="/images/realm.png" alt="Testing behavioral adaptation in repeated LLM agent interactions">
+        <img class="publication-thumb publication-thumb--compact publication-thumb--contain" src="/images/realm.png" alt="Testing behavioral adaptation in repeated LLM agent interactions">
         <div class="publication-list-content">
             <div class="publication-venue">EMNLP 2026 Workshop REALM</div>
             <a class="publication-title" href="https://openreview.net/forum?id=PDQxtrrHVs">Testing Behavioral Adaptation in Repeated Interactions Between LLM Agents</a>
@@ -149,7 +149,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     </div>
 
     <div class="publication-list-item publication-list-item--featured">
-        <div class="publication-thumb publication-thumb--semantictap">
+        <div class="publication-thumb publication-thumb--compact publication-thumb--semantictap">
             <img src="https://s2.loli.net/2024/11/22/SwoF3c1CXb6TPp7.jpg" alt="SemanticTap web interface and example of redesigned smartphone vibration">
         </div>
         <div class="publication-list-content">
@@ -184,7 +184,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 <div class="publication-list open-source-list">
     <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://i.ibb.co/3yy9B9ty/Screenshot-2026-01-01-at-23-26-17-1.png" alt="Easy-Vibe open-source learning project">
+        <img class="publication-thumb publication-thumb--compact" src="https://i.ibb.co/3yy9B9ty/Screenshot-2026-01-01-at-23-26-17-1.png" alt="Easy-Vibe open-source learning project">
         <div class="publication-list-content">
             <div class="publication-venue">GitHub · Open Source</div>
             <a class="publication-title" href="https://github.com/datawhalechina/easy-vibe">Easy-Vibe — Learn Vibe Coding by Building</a>

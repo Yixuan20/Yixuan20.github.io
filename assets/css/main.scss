@@ -184,35 +184,41 @@
     }
 }
 
-.design-grid .paper-box-image img,
-.publication-list .publication-thumb {
+.design-grid .paper-box-image img {
     height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
 
 .publication-list {
-    margin: .75rem 0 2rem;
+    margin: .6rem 0 1.4rem;
     border-top: 1px solid #e6e8eb;
 
     .publication-list-item {
-        padding: 1rem 0;
+        padding: .65rem 0;
         border-bottom: 1px solid #e6e8eb;
     }
 
     .publication-list-item--featured {
         display: grid;
         grid-template-columns: var(--project-cover-width);
-        gap: .8rem;
+        gap: .55rem;
         align-items: start;
     }
 
     .publication-thumb {
         display: block;
         width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
         margin-top: .1rem;
         border-radius: 5px;
         box-shadow: 0 2px 7px rgba(28, 39, 49, .12);
+    }
+
+    .publication-thumb--compact {
+        aspect-ratio: 5 / 2;
     }
 
     .publication-thumb--contain {
