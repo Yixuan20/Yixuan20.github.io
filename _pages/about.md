@@ -77,7 +77,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/vhook.gif" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
@@ -96,7 +96,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/hanoch.gif" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
@@ -114,7 +114,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/tactio.gif" alt="Tactio distributed haptic interface for virtual reality" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">In submission</div>
@@ -127,7 +127,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 ## PEER-REVIEWED EXTENDED ABSTRACTS
 
 <div class="publication-list">
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/redfox.gif" alt="CAREFox embodied learning companion system" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM MM '26 Demo</div>
@@ -145,7 +145,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/sofibudy.gif" alt="SofiBuddy soft on-body interface" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM SIGGRAPH Asia '25 Poster</div>
@@ -155,7 +155,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/emopus.gif" alt="EmoPus AI desk companion octopus" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM UIST '24 SIC</div>

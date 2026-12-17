@@ -87,10 +87,25 @@
 
 }
 
+.page__content {
+    --project-columns: 1;
+    --project-gap: 1.5rem;
+    --project-cover-width: calc((100% - (var(--project-columns) - 1) * var(--project-gap)) / var(--project-columns) - 2px);
+
+    @include breakpoint($medium) {
+        --project-columns: 2;
+    }
+
+    @include breakpoint($large) {
+        --project-columns: 3;
+        --project-gap: 1.1rem;
+    }
+}
+
 .design-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+    grid-template-columns: repeat(var(--project-columns), minmax(0, 1fr));
+    gap: var(--project-gap);
     margin: 1.25rem 0 2.5rem;
 
     .paper-box {
@@ -124,8 +139,6 @@
                 display: block;
                 width: 100%;
                 max-width: none;
-                aspect-ratio: 16 / 9;
-                object-fit: cover;
                 box-shadow: none;
             }
         }
@@ -169,15 +182,13 @@
             letter-spacing: .01em;
         }
     }
+}
 
-    @include breakpoint($medium) {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    @include breakpoint($large) {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1.1rem;
-    }
+.design-grid .paper-box-image img,
+.publication-list .publication-thumb {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
 .publication-list {
@@ -191,26 +202,16 @@
 
     .publication-list-item--featured {
         display: grid;
-        grid-template-columns: 128px minmax(0, 1fr);
+        grid-template-columns: var(--project-cover-width);
         gap: .8rem;
         align-items: start;
-    }
-
-    .publication-list-item--animated {
-        grid-template-columns: minmax(0, 1fr);
-
-        .publication-thumb {
-            max-width: 480px;
-        }
     }
 
     .publication-thumb {
         display: block;
         width: 100%;
-        aspect-ratio: 16 / 9;
         margin-top: .1rem;
         border-radius: 5px;
-        object-fit: cover;
         box-shadow: 0 2px 7px rgba(28, 39, 49, .12);
     }
 
@@ -264,12 +265,8 @@
 
     @include breakpoint($medium) {
         .publication-list-item--featured {
-            grid-template-columns: 224px minmax(0, 1fr);
+            grid-template-columns: var(--project-cover-width) minmax(0, 1fr);
             gap: 1rem;
-        }
-
-        .publication-list-item--animated {
-            grid-template-columns: 300px minmax(0, 1fr);
         }
     }
 }
