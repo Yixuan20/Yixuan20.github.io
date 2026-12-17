@@ -155,8 +155,8 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
         </div>
     </div>
 
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="https://s2.loli.net/2024/11/22/dU7nPHlKVIeNOWu.png" alt="EmoPus AI desk companion octopus">
+    <div class="publication-list-item publication-list-item--featured publication-list-item--animated">
+        <img class="publication-thumb" src="/images/project-gifs/emopus.gif" alt="EmoPus AI desk companion octopus" loading="lazy">
         <div class="publication-list-content">
             <div class="publication-venue">ACM UIST '24 SIC</div>
             <a class="publication-title" href="https://dl.acm.org/doi/abs/10.1145/3672539.3686730">EmoPus: Providing Emotional and Tactile Comfort with an AI Desk Companion Octopus</a>
