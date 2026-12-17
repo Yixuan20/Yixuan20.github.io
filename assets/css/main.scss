@@ -124,7 +124,7 @@
                 display: block;
                 width: 100%;
                 max-width: none;
-                aspect-ratio: 2 / 1;
+                aspect-ratio: 16 / 9;
                 object-fit: cover;
                 box-shadow: none;
             }
@@ -191,15 +191,15 @@
 
     .publication-list-item--featured {
         display: grid;
-        grid-template-columns: 112px minmax(0, 1fr);
+        grid-template-columns: 128px minmax(0, 1fr);
         gap: .8rem;
         align-items: start;
     }
 
     .publication-thumb {
         display: block;
-        width: 112px;
-        height: 56px;
+        width: 100%;
+        aspect-ratio: 16 / 9;
         margin-top: .1rem;
         border-radius: 5px;
         object-fit: cover;
@@ -256,13 +256,8 @@
 
     @include breakpoint($medium) {
         .publication-list-item--featured {
-            grid-template-columns: 160px minmax(0, 1fr);
+            grid-template-columns: 224px minmax(0, 1fr);
             gap: 1rem;
-        }
-
-        .publication-thumb {
-            width: 160px;
-            height: 72px;
         }
     }
 }
