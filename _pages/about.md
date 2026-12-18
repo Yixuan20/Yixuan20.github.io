@@ -32,7 +32,6 @@ Since October 2026, I’ve been an HCI research intern at BMW Group Research and
 - 12/2026 — One paper was accepted at CHI ’27 (acceptance rate 19%)🎉
 - 6/2026 — One co-author paper was accepted at UIST ’26.
 - 2/2026 — A first-author poster was accepted at CHI ’26!
-- 1/2026 — One paper was accepted at CHI ’26; another was rejected in Round 2 😭.
 - 12/2025 — SofiBuddy won the SIGGRAPH Asia ’25 Audience Choice Award!
 
 # 📝 Publications 
