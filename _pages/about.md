@@ -42,7 +42,7 @@ Since October 2026, I’ve been an HCI research intern at BMW Group in Germany, 
         <div class="publication-list-content">
             <div class="publication-venue">ACM CHI ’27 <span class="publication-acceptance">(acceptance rate 19%)</span></div>
             <div class="publication-title">HanoCH: Supporting BLV Users in Active Exploration of Cultural Heritage through Modular Multimodal Interaction</div>
-            <p><b>Yixuan Li</b>, Pingting Chen, Ziqi Gong, Kerui Chen, Jiayong Xie, Liang He, Xin Tong</p>
+            <p><b>Yixuan Li</b>, Pingting Chen, Ziqi Gong, Kerui Chen, Jiayong Xie, Liang He, Yang Jiao, Xin Tong</p>
             <div class="publication-tags">
                 <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
             </div>
