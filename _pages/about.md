@@ -19,7 +19,7 @@ redirect_from:
 
 I am an M.S. student in **Electronic Information at Tsinghua University** and am studying **Informatics at the Technical University of Munich** as an exchange student from 2026 to 2027. I hold a B.A. in Product Design with a minor in Computer Art from Beijing Forestry University.
 
-With a background in **Electrical Engineering** and **Product Design**, I focus on embodied generative AI, tangible interaction, and human-centered AI, with research experience at the [PEACH Lab at ETH Zurich](https://peachlab.inf.ethz.ch/), [ARK Lab at HKUST (GZ)](https://arkxlab.github.io/), the [Future Laboratory at Tsinghua University](https://thfl.tsinghua.edu.cn/en/), and the [DE4M Lab at UT Dallas](https://www.de4m.xyz/).
+With a background in **Electrical Engineering** and **Product Design**, I focus on embodied generative AI, tangible interaction, and human-centered AI. I work with [April Yi Wang](https://aprilwang.me/) at the [PEACH Lab at ETH Zurich](https://peachlab.inf.ethz.ch/). I have also worked with [Liang He](https://www.lianghe.me/) at the [DE4M Lab at UT Dallas](https://www.de4m.xyz/), [Xin Tong](https://arkxlab.github.io/profile/xintong.html) at the [ARK Lab at HKUST (GZ)](https://arkxlab.github.io/), and [Yang Jiao](https://thfl.tsinghua.edu.cn/en/yjdw/jzg/Central_Organization/r/Resercher/Yang_Jiao.htm) at the [Future Laboratory at Tsinghua University](https://thfl.tsinghua.edu.cn/en/).
 
 <!-- Intro image temporarily hidden.
 <img src="https://i.ibb.co/N6qSyWR9/Frame-1410125407.png" alt="Frame 1410125407" border="0" style="width: 100%; height: auto;" />
