@@ -290,15 +290,38 @@
         font-weight: 600;
     }
 
-    .publication-topic {
-        display: inline-block;
+    .publication-tags {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: .25rem .55rem;
         margin-top: .35rem;
+
+        .publication-keywords {
+            margin-top: 0;
+        }
+    }
+
+    .publication-topic {
         padding: .12em .55em;
         border-radius: 999px;
-        background: #edf2f7;
-        color: #405b78;
         font-size: .72em;
         font-weight: 600;
+    }
+
+    .publication-topic--collaboration {
+        background: #e8f1ff;
+        color: #254b76;
+    }
+
+    .publication-topic--multimodal {
+        background: #f0e9fa;
+        color: #5b3b76;
+    }
+
+    .publication-topic--embodied {
+        background: #e4f3ec;
+        color: #205e49;
     }
 
     @include breakpoint($medium) {

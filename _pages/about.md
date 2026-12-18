@@ -37,13 +37,27 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 <div class="publication-list publication-list--no-last-divider">
     <div class="publication-list-item publication-list-item--featured">
+        <img class="publication-thumb" src="/images/project-gifs/hanoch.gif" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
+        <div class="publication-list-content">
+            <div class="publication-venue">ACM CHI ’27 <span class="publication-acceptance">(acceptance rate 19%)</span></div>
+            <div class="publication-title">HanoCH: Supporting BLV Users in Active Exploration of Cultural Heritage through Modular Multimodal Interaction</div>
+            <p><b>Yixuan Li</b>, Pingting Chen, Ziqi Gong, Kerui Chen, Jiayong Xie, Liang He, Xin Tong</p>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/genrole.gif" alt="GenRole personalized role-play system" loading="lazy">
         <div class="publication-list-content">
-            <div class="publication-venue">ACM CHI '26</div>
+            <div class="publication-venue">ACM CHI ’26 <span class="publication-acceptance">(acceptance rate 25.3%)</span></div>
             <div class="publication-title">GenRole: Personalizing Role Play for Educators Supporting Autistic Students’ Social Interaction Learning</div>
             <p><b>Yixuan Li</b>, Keyi Zeng, Jiaqi Zong, Yingying Zhang, Hongzhu Deng, Li Wang, Xin Tong∗</p>
-            <div class="publication-keywords">Interactive Systems · AI-Assisted Creative Tools</div>
-            <span class="publication-topic">Human–AI Collaboration</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--collaboration">Human–AI Collaboration</span>
+                <span class="publication-keywords">Interactive Systems · AI-Assisted Creative Tools</span>
+            </div>
         </div>
     </div>
 
@@ -55,8 +69,10 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM ICMI '24</div>
             <a class="publication-title" href="https://dl.acm.org/doi/abs/10.1145/3678957.3685739">SemanticTap: A Haptic Toolkit for Vibration Semantic Design of Smartphone</a>
             <p>Rui Zhang∗, <b>Yixuan Li∗</b>, Zihuang Wu, Yong Zhang, Jie Zhao, Yang Jiao†</p>
-            <div class="publication-keywords">Haptic Experience · Vibration Design Toolkit</div>
-            <span class="publication-topic">Multimodal Interaction &amp; AI</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
+                <span class="publication-keywords">Haptic Experience · Vibration Design Toolkit</span>
+            </div>
         </div>
     </div>
 
@@ -66,8 +82,10 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM ChineseCHI '24 · International Chinese Association of Computer Human Interaction</div>
             <div class="publication-title">HapticMetric: A Smartphone Haptic Experience Computing System [J]</div>
             <p><b>Yixuan Li∗</b>, Rui Zhang∗, Yang Jiao</p>
-            <div class="publication-keywords">Haptic Experience · Vibration Metrics</div>
-            <span class="publication-topic">Multimodal Interaction &amp; AI</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
+                <span class="publication-keywords">Haptic Experience · Vibration Metrics</span>
+            </div>
         </div>
     </div>
 
@@ -77,8 +95,10 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">IJHCI '26</div>
             <div class="publication-title">Glitter: Exploring an LLM Virtual Agent for Supporting Practitioners in Behavioral Interventions of Autistic Children</div>
             <p>Xin Tong, Liwen He, Zhaowen Deng, Weibo Li, Ziheng Tang, <b>Yixuan Li</b>, Yutong Ren, Matthew Louis Mauriello, Ming Li</p>
-            <div class="publication-keywords">LLM Virtual Agent · Behavioral Interventions</div>
-            <span class="publication-topic">Human–AI Collaboration</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--collaboration">Human–AI Collaboration</span>
+                <span class="publication-keywords">LLM Virtual Agent · Behavioral Interventions</span>
+            </div>
         </div>
     </div>
 
@@ -88,8 +108,10 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
             <a class="publication-title" href="https://programs.sigchi.org/uist/2026/program/session/278204">V-Hook: Morphology-Mediated Vibration-Driven Locomotion through 3D-Printed Hook Structures</a>
             <p>Shuai Wang, Xichun Wang, Junzhe Ji, Xiaoyang Zhu, Shuyang Ji, Yue Tao, Yue Chen, <b>Yixuan Li</b>, Zonglin Lai, Ye Tao, Guanyun Wang</p>
-            <div class="publication-keywords">Co-author · Vibration-Driven Locomotion · Computational Fabrication</div>
-            <span class="publication-topic">Embodied &amp; Robotic Interfaces</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--embodied">Embodied &amp; Robotic Interfaces</span>
+                <span class="publication-keywords">Co-author · Vibration-Driven Locomotion · Computational Fabrication</span>
+            </div>
         </div>
     </div>
 
@@ -99,17 +121,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">In submission</div>
             <div class="publication-title">FabForge: AI-Assisted Fabrication Research Ideation through Cross-Discipline Exploration</div>
             <p><b>Yixuan Li</b>, Zimai Qin, Liang He</p>
-            <span class="publication-topic">Human–AI Collaboration</span>
-        </div>
-    </div>
-
-    <div class="publication-list-item publication-list-item--featured">
-        <img class="publication-thumb" src="/images/project-gifs/hanoch.gif" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
-        <div class="publication-list-content">
-            <div class="publication-venue">ACM CHI ’27 <span class="publication-acceptance">(acceptance rate 19%)</span></div>
-            <div class="publication-title">HanoCH: Supporting BLV Users in Active Exploration of Cultural Heritage through Modular Multimodal Interaction</div>
-            <p><b>Yixuan Li</b>, Pingting Chen, Ziqi Gong, Kerui Chen, Jiayong Xie, Liang He, Xin Tong</p>
-            <span class="publication-topic">Multimodal Interaction &amp; AI</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--collaboration">Human–AI Collaboration</span>
+            </div>
         </div>
     </div>
 
@@ -119,7 +133,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">In submission</div>
             <div class="publication-title">Move2Motion: 3D Motion Design Using Embodied Motion Gesturing and Prompt-Based Movement Description</div>
             <p>Ke Huang∗, <b>Yixuan Li∗</b>, Yimo Xu∗, RAY LC</p>
-            <span class="publication-topic">Multimodal Interaction &amp; AI</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
+            </div>
         </div>
     </div>
 
@@ -129,7 +145,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">In submission</div>
             <div class="publication-title">Tactio: A Distributed Haptic Interface for On-Demand Contact Feedback in Virtual Reality</div>
             <p><b>Yixuan Li</b>, Aezaz Ali, Yifan Jia, Liang He</p>
-            <span class="publication-topic">Embodied &amp; Robotic Interfaces</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--embodied">Embodied &amp; Robotic Interfaces</span>
+            </div>
         </div>
     </div>
 </div>
@@ -143,7 +161,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM MM '26 Demo</div>
             <div class="publication-title">CAREFox: An LLM-Assisted Embodied Multimodal Companion for Care-Based EFL Learning with Children</div>
             <p><b>Yixuan Li</b>, Zixuan Gui, Yutian Lu, Shuai Wang, Mingyue Qu, Shiguang Ni</p>
-            <span class="publication-topic">Embodied &amp; Robotic Interfaces</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--embodied">Embodied &amp; Robotic Interfaces</span>
+            </div>
         </div>
     </div>
 
@@ -153,7 +173,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM CHI '26 Poster</div>
             <div class="publication-title">From Waste to Worth: A Participatory Service System for Furniture Upcycling with Recycled Plastics</div>
             <p><b>Yixuan Li</b>, Peixuan Liu, Jie Zhang, Xin Tong</p>
-            <span class="publication-topic">Multimodal Interaction &amp; AI</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--multimodal">Multimodal Interaction &amp; AI</span>
+            </div>
         </div>
     </div>
 
@@ -164,7 +186,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <a class="publication-title" href="https://dl.acm.org/doi/10.1145/3757374.3771432">SofiBuddy: Soft mobile Interface for On-Body Interaction</a>
             <p><b>Yixuan Li</b>, Jie Yu, Chenwan Zhong, Zhaowen Deng, Teng Han, Yi Cai, Xin Tong†</p>
             <div class="publication-note">🏅 Audience Choice Award</div>
-            <span class="publication-topic">Embodied &amp; Robotic Interfaces</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--embodied">Embodied &amp; Robotic Interfaces</span>
+            </div>
         </div>
     </div>
 
@@ -174,7 +198,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">ACM UIST '24 SIC</div>
             <a class="publication-title" href="https://dl.acm.org/doi/abs/10.1145/3672539.3686730">EmoPus: Providing Emotional and Tactile Comfort with an AI Desk Companion Octopus</a>
             <p><b>Yixuan Li∗</b>, Zhaowen Deng∗, Yanying Zhu · <a href="https://www.youtube.com/watch?v=6pnTmdU3NJw&t=12s">Video</a></p>
-            <span class="publication-topic">Embodied &amp; Robotic Interfaces</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--embodied">Embodied &amp; Robotic Interfaces</span>
+            </div>
         </div>
     </div>
 
@@ -184,7 +210,9 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
             <div class="publication-venue">EMNLP 2026 Workshop REALM</div>
             <a class="publication-title" href="https://openreview.net/forum?id=PDQxtrrHVs">Testing Behavioral Adaptation in Repeated Interactions Between LLM Agents</a>
             <p>Lixin Liu, <b>Yixuan Li</b>, Yutian Lu, Shiguang Ni</p>
-            <span class="publication-topic">Human–AI Collaboration</span>
+            <div class="publication-tags">
+                <span class="publication-topic publication-topic--collaboration">Human–AI Collaboration</span>
+            </div>
         </div>
     </div>
 </div>
