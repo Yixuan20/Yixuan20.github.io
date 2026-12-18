@@ -190,6 +190,12 @@
     object-fit: cover;
 }
 
+.publication-summary {
+    margin: .25rem 0;
+    color: #536b88;
+    font-size: .84em;
+}
+
 .publication-list {
     margin: .6rem 0 1.4rem;
     border-top: 1px solid #e6e8eb;
@@ -255,6 +261,11 @@
         text-transform: uppercase;
     }
 
+    .publication-acceptance {
+        letter-spacing: normal;
+        text-transform: none;
+    }
+
     .publication-title {
         display: block;
         color: #1d2733;
@@ -282,6 +293,17 @@
         margin-top: .35rem;
         color: #536b88;
         font-size: .78em;
+        font-weight: 600;
+    }
+
+    .publication-topic {
+        display: inline-block;
+        margin-top: .35rem;
+        padding: .12em .55em;
+        border-radius: 999px;
+        background: #edf2f7;
+        color: #405b78;
+        font-size: .72em;
         font-weight: 600;
     }
 
