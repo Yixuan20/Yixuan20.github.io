@@ -35,10 +35,6 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
 
 # 📝 Publications 
 
-## Papers
-
-<p class="publication-summary">6 accepted · 3 in submission</p>
-
 <div class="publication-list publication-list--no-last-divider">
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/genrole.gif" alt="GenRole personalized role-play system" loading="lazy">
