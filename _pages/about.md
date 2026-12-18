@@ -92,7 +92,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb publication-thumb--compact" src="https://i.ibb.co/R4syvHQM/Screenshot-2026-06-06-at-13-13-22.png" alt="Glitter LLM virtual agent">
         <div class="publication-list-content">
-            <div class="publication-venue">IJHCI '26</div>
+            <div class="publication-venue">IJHCI '26 <span class="publication-acceptance">(acceptance rate 16%)</span></div>
             <div class="publication-title">Glitter: Exploring an LLM Virtual Agent for Supporting Practitioners in Behavioral Interventions of Autistic Children</div>
             <p>Xin Tong, Liwen He, Zhaowen Deng, Weibo Li, Ziheng Tang, <b>Yixuan Li</b>, Yutong Ren, Matthew Louis Mauriello, Ming Li</p>
             <div class="publication-tags">
@@ -105,7 +105,7 @@ With a background in **Electrical Engineering** and **Product Design**, I focus 
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/vhook.gif" alt="V-Hook vibration-driven locomotion design interface" loading="lazy">
         <div class="publication-list-content">
-            <div class="publication-venue">ACM UIST '26 · Paper &amp; Demo</div>
+            <div class="publication-venue">ACM UIST '26 · Paper <span class="publication-acceptance">(acceptance rate 19.9%)</span> &amp; Demo</div>
             <a class="publication-title" href="https://programs.sigchi.org/uist/2026/program/session/278204">V-Hook: Morphology-Mediated Vibration-Driven Locomotion through 3D-Printed Hook Structures</a>
             <p>Shuai Wang, Xichun Wang, Junzhe Ji, Xiaoyang Zhu, Shuyang Ji, Yue Tao, Yue Chen, <b>Yixuan Li</b>, Zonglin Lai, Ye Tao, Guanyun Wang</p>
             <div class="publication-tags">
