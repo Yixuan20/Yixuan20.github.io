@@ -191,6 +191,7 @@
 }
 
 .publication-list {
+    --publication-cover-width: min(var(--project-cover-width), 240px);
     margin: .6rem 0 1.4rem;
     border-top: 1px solid #e6e8eb;
 
@@ -201,7 +202,7 @@
 
     .publication-list-item--featured {
         display: grid;
-        grid-template-columns: var(--project-cover-width);
+        grid-template-columns: var(--publication-cover-width);
         gap: .55rem;
         align-items: start;
     }
@@ -326,7 +327,7 @@
 
     @include breakpoint($medium) {
         .publication-list-item--featured {
-            grid-template-columns: var(--project-cover-width) minmax(0, 1fr);
+            grid-template-columns: var(--publication-cover-width) minmax(0, 1fr);
             gap: 1rem;
         }
     }
