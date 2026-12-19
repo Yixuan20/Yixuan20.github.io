@@ -29,7 +29,7 @@ Since October 2026, I’ve been an HCI research intern at BMW Group in Germany, 
 
 # 📰 News
 
-- 12/2026 — One paper was accepted at CHI ’27 (acceptance rate 19%)🎉
+- 12/2026 — One paper was accepted at CHI ’27 🎉
 - 6/2026 — One co-author paper was accepted at UIST ’26.
 - 2/2026 — A first-author poster was accepted at CHI ’26!
 - 12/2025 — SofiBuddy won the SIGGRAPH Asia ’25 Audience Choice Award!
@@ -40,7 +40,7 @@ Since October 2026, I’ve been an HCI research intern at BMW Group in Germany, 
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/project-gifs/hanoch.gif" alt="HanoCH cultural heritage accessibility interaction system" loading="lazy">
         <div class="publication-list-content">
-            <div class="publication-venue">ACM CHI ’27 <span class="publication-acceptance">(acceptance rate 19%)</span></div>
+            <div class="publication-venue">ACM CHI ’27</div>
             <div class="publication-title">HanoCH: Supporting BLV Users in Active Exploration of Cultural Heritage through Modular Multimodal Interaction</div>
             <p><b>Yixuan Li</b>, Pingting Chen, Ziqi Gong, Kerui Chen, Jiayong Xie, Liang He, Yang Jiao, Xin Tong</p>
             <div class="publication-tags">
