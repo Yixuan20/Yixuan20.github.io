@@ -80,7 +80,7 @@ Since October 2026, I’ve been an HCI research intern at BMW Group in Germany, 
     <div class="publication-list-item publication-list-item--featured">
         <img class="publication-thumb" src="/images/HapticMetric.png" alt="HapticMetric vibration waveform features">
         <div class="publication-list-content">
-            <div class="publication-venue">ACM ChineseCHI '24 · International Chinese Association of Computer Human Interaction</div>
+            <div class="publication-venue">ACM Chinese CHI ’24 · now ICHEC</div>
             <div class="publication-title">HapticMetric: A Smartphone Haptic Experience Computing System [J]</div>
             <p><b>Yixuan Li∗</b>, Rui Zhang∗, Yang Jiao</p>
             <div class="publication-tags">
